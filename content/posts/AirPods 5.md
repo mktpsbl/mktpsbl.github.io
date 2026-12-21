@@ -1,5 +1,5 @@
 ---
-title: "AirPods 5 is so underrated. Don't count it out just because it's the budget AirPods"
+title: "AirPods 5 Is So Underrated. Don't Count It Out Just Because It's the Budget AirPods."
 date: 2026-12-20
 ---
 
