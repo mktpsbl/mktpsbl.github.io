@@ -47,4 +47,18 @@ I also want to point out that my experience on each of these ships are affected 
 * Carnival Chocolate Melting Cake
 * Merch. There is a big variety of merch to buy, and many Firenze specific merch. They are genuinely detailed too, not just slapping a name onto it. 
 * Cheap. People call it the Walmart of the Seas lol. 
-*
+* Explorability. Rather than a big Promenade like the two other ships, the lower decks are separated into individual decks. That makes the ship feel smaller (I mean it is quite a bit smaller) but more explorable. 
+* Hot tubs are open at night
+* Simple disembarkation
+
+### Cons: 
+* No indoor pool or hot tubs (Especially felt this with a December itinerary)
+* No complimentary communication in the app between guests in the same cabin. Also more expensive wifi compared to the other two cruise lines. 
+* Requires someone 25+ in the stateroom if someone in the stateroom is under 21. 
+* Late night food is limited. 
+* Weird stairs layout at the middle of the lido deck to the top decks. The only way to go from deck 11 to deck 12 in the middle is to go through the arcade, which is pretty hidden. 
+* Embarkation day was the longest on this one. Our boarding passes and IDs were checked numerous times, and each step has a line. From entering the terminal to the final step of boarding the ship there are at least 4 different lines. 
+* Smaller ship (you can walk from one end to the other pretty quick) (although this can be a pro too depending on your preferences). 
+* Limited and low-budget shows. No wow features like on RC, rather they focus on connecting to the audience (which is good too!)
+
+Overall my favourite is Royal Caribbean Wonder of the Seas. I really appreciate the premium features of the ship, both from the ship itself and the experience I got from the events. I also like how I can just walk around anywhere on the ship and find complimentary food. However, if you are a party animal, I definitely recommend Carnival more. It is indeed a party cruise and everything is just more lively on the ship. While Royal Caribbean maxes out on how they can impress you with their ship features and shows, I think Carnival utilizes the guests themselves to create a positive experience. MSC on the other hand, I have to say I’m sorry but I just do not recommend it, especially for first-time cruisers. I feel like if first-time cruisers went on MSC they may have a bad first impression of cruising. The only thing I can vouch for MSC is how their ships are usually more modernly designed if you are into that.
